@@ -1,0 +1,15 @@
+# Whitelist: only the topic-model code and its documentation are tracked.
+# Everything else in this folder (Scopus/WoS exports with abstracts, PDFs, outputs, paper drafts) stays local.
+*
+!.gitignore
+!README.md
+!requirements.txt
+!preprocess.py
+!tune_models.py
+!compare_models.py
+!final_model.py
+!topic_utils.py
+!supplementary.py
+!data/
+data/*
+!data/corpus_198_dois.csv
